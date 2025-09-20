@@ -1,0 +1,7 @@
+{
+  "name": "Gallerytwo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
